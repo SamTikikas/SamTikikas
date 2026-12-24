@@ -4,7 +4,7 @@
 
 ### [▶ Open my live portfolio](https://samtikikas.github.io/)
 
-Push a marble through the system, break a server, and watch it recover.
+Order a pizza and follow it through six layers. Break a server on the way, and watch it recover.
 
 ---
 
@@ -49,35 +49,35 @@ Student research on finding 10 organs in CT scans, using 4,720 images and compar
 
 ---
 
-### A customer paid ₹500. The connection dropped, and no reply came back.
+## 🍕 You order a pizza. The app freezes.
 
-**Did the payment work? Pick what the system should do.**
+Did the order go through? You can't tell, and you're hungry. **What should the app do?**
 
-<details><summary><b>Charge the customer again</b></summary>
+<details><summary><b>Order again</b></summary>
 <br>
 
-💥 **Charged twice.** The first payment had worked all along. Only the reply got lost.
+🍕🍕 **Two pizzas arrive.** The first order had worked all along. Only the reply got lost.
 
 </details>
 
 <details><summary><b>Assume it failed</b></summary>
 <br>
 
-😬 **Paid, but no booking.** They'll call you, and they won't be happy.
+🍳 **You cook dinner.** Then a pizza turns up anyway.
 
 </details>
 
-<details><summary><b>Ask again with the same key</b></summary>
+<details><summary><b>Ask again, with the same order number</b></summary>
 <br>
 
-✅ **Charged once, and booked.** The bank has seen that key before, so it returns the first answer.
+🍕 **One pizza, hot and on time.** The kitchen has seen that number before, so it just says "already cooking".
 
 ```js
-// Same payment, same key, however many times we ask.
-await bank.charge({ amount: 500, key: payment.id })
+// Same order, same number, however many times we ask.
+await kitchen.order({ pizza: 'margherita', id: order.id })
 ```
 
-This is the part I enjoy most. [Try the whole failure lab](https://samtikikas.github.io/#reliability).
+Bookings, messages and phone calls all have this problem. [Break the whole pizza app yourself](https://samtikikas.github.io/#reliability).
 
 </details>
 
