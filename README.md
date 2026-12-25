@@ -4,7 +4,7 @@
 
 ### [▶ Open my live portfolio](https://samtikikas.github.io/)
 
-Order a pizza and follow it through six layers. Break a server on the way, and watch it recover.
+It's 2:14 am. Your business is asleep, and your software isn't. Get it through the night, then read your report at 9:00.
 
 ---
 
@@ -15,7 +15,7 @@ Order a pizza and follow it through six layers. Break a server on the way, and w
 I'm part of the team. I work across its React interface, Node.js backend and AI features, with more than 100 changes merged into the main product.
 
 - **One door for every candidate.** People arrive from forms, spreadsheets and résumé files. Each one becomes a single person, once.
-- **Calls that are safe to retry.** Every call request carries its own key, so a retry can't ring the same person twice.
+- **Calls that are safe to retry.** Every call request carries its own key, which helps stop a retry from ringing the same person twice.
 - **An AI brief assistant.** It helps turn a job description into a clear search, and it can't quietly overwrite someone's notes.
 
 ### A real-time AI interviewer
@@ -49,35 +49,35 @@ Student research on finding 10 organs in CT scans, using 4,720 images and compar
 
 ---
 
-## 🍕 You order a pizza. The app freezes.
+## 🌙 2:18 am. The email service goes quiet.
 
-Did the order go through? You can't tell, and you're hungry. **What should the app do?**
+An email went out to a customer, and no reply came back. Did they get it? **What should the system do?**
 
-<details><summary><b>Order again</b></summary>
+<details><summary><b>Send it again</b></summary>
 <br>
 
-🍕🍕 **Two pizzas arrive.** The first order had worked all along. Only the reply got lost.
+📨📨 **They may now have two.** If the first one arrived, only the reply got lost.
 
 </details>
 
 <details><summary><b>Assume it failed</b></summary>
 <br>
 
-🍳 **You cook dinner.** Then a pizza turns up anyway.
+🤷 **Now your team is guessing.** The email may already be in their inbox.
 
 </details>
 
-<details><summary><b>Ask again, with the same order number</b></summary>
+<details><summary><b>Ask again, with the same request number</b></summary>
 <br>
 
-🍕 **One pizza, hot and on time.** The kitchen has seen that number before, so it just says "already cooking".
+📨 **This is how I build it.** If the email service remembers that number, it can say "already sent" instead of sending another.
 
 ```js
-// Same order, same number, however many times we ask.
-await kitchen.order({ pizza: 'margherita', id: order.id })
+// Same email, same number, however many times we ask.
+await email.send({ to: customer, template: 'proposal', idempotencyKey: request.id })
 ```
 
-Bookings, messages and phone calls all have this problem. [Break the whole pizza app yourself](https://samtikikas.github.io/#reliability).
+Bookings, payments and phone calls all have this problem. [Break the whole system yourself](https://samtikikas.github.io/#reliability), or read [three decisions from my real work](https://samtikikas.github.io/#work) and what each one cost.
 
 </details>
 
@@ -85,4 +85,4 @@ Bookings, messages and phone calls all have this problem. [Break the whole pizza
 
 ## Have a hard problem?
 
-I'm open to freelance work. [Tell me about it](https://samtikikas.github.io/#contact), email [samtikikas@gmail.com](mailto:samtikikas@gmail.com), or find me on [LinkedIn](https://www.linkedin.com/in/samtikikasgera).
+I'm open to freelance work. [Ask for a call](https://samtikikas.github.io/#contact), email [samtikikas@gmail.com](mailto:samtikikas@gmail.com), or find me on [LinkedIn](https://www.linkedin.com/in/samtikikasgera).
